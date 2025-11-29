@@ -1,0 +1,2 @@
+# hah transliterator
+so i found an alphabet system and my first thought was "I wanna turn this into a react app" so here yall go, a very poorly made react transliterator using python (i couldnt find an alternative to PIL), nodeJS, react, vite, tailwind, and god knows what else
